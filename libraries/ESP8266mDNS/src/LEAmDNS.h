@@ -134,7 +134,7 @@ namespace MDNSImplementation
 
 #define MDNS_IP4_SUPPORT
 #if LWIP_IPV6
-//#define MDNS_IP6_SUPPORT
+#define MDNS_IP6_SUPPORT
 #endif
 
 #ifdef MDNS_IP4_SUPPORT
